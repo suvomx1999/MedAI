@@ -1,0 +1,40 @@
+# Dependency Management
+node_modules/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build and Dist
+dist/
+build/
+.next/
+out/
+
+# Environment and Keys
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large Assets/Models (Recommendation: Store in Cloud/LFS)
+*.mp4
+*.pt
+*.pth
+*.bin
+*.weights
+
+# Local DB/Logs
+*.log
+*.sqlite
+*.json
+!insurance_india.json # Keep specific data files if necessary
